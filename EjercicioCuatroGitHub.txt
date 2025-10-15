@@ -1,0 +1,3 @@
+Este es el archivo EjercicioCuatroGitHub.txt
+Creado para el ejercicio de GitHub
+Fecha: 15 de octubre de 2025
