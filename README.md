@@ -49,3 +49,6 @@ pytest -q
 docker build -t agentic-rag .
 docker run -p 8000:8000 agentic-rag
 ```
+
+<!-- meta:desc -->
+<!-- meta:sync 1785960932 -->
